@@ -1,0 +1,19 @@
+SK JURÍDICO — PROGRAMA DO COMPUTADOR
+====================================
+
+COMO LIGAR (igual a Replit: um terminal liga o jurídico)
+  Dois cliques em  SK-Juridico-PC.py
+  - Abre uma janela preta: ela É o jurídico ligado. Deixe aberta (pode minimizar).
+  - O jurídico abre sozinho no Edge/Chrome, como programa.
+  - O terminal do computador já vem ligado: o ⌨️ do AI Studio e o ⚖️ Modo Jurídico usam ele. NÃO precisa de Termux.
+  - Também ligam: a ponte das IAs (Monica…), DataJud, PDPJ e o Extrator de páginas.
+
+Ou pelo terminal (cmd), dentro desta pasta:
+      python SK-Juridico-PC.py
+
+PRECISA
+  Python 3 (grátis, python.org — na instalação marque "Add python.exe to PATH").
+  Voz Francisco (opcional): rode uma vez no terminal  pip install edge-tts
+
+Fechar a janela preta = desliga o jurídico. Para usar de novo: dois cliques no SK-Juridico-PC.py.
+Seus dados (chaves, receitas, modelos) ficam guardados no navegador deste computador, no endereço http://127.0.0.1:7720.
